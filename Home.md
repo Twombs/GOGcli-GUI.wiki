@@ -2,7 +2,7 @@ Welcome to the GOGcli-GUI wiki!
 
 This will contain information about the **GOGcli GUI** program - what it is and how to use it.
 
-![](https://user-images.githubusercontent.com/19166041/109964344-77b8aa00-7d3d-11eb-9e3b-2c459a2ceffb.png)
+![](https://github.com/Twombs/GOGcli-GUI/blob/main/Screenshots/gogcli_main_5.png?raw=true)
 
 **GOGcli GUI** is a frontend program (GUI) for the gogcli.exe (GOG Client) program.
 

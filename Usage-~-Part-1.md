@@ -37,7 +37,7 @@ GOGcli GUI and gogcli are an alternate solution to Galaxy, for downloading your 
 
 ![](https://github.com/Twombs/GOGcli-GUI/blob/main/Tutorial/Tutor_03.png?raw=true)
 
-7. Read the information near the top of the **SETUP** program window.
+7. Read the information near the top of the **SETUP** window.
 
 8. Click the **CREATE COOKIE** button. That creates an empty '**Cookie.txt**' file for you to populate. It also enables the disabled buttons etc.
 

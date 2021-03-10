@@ -14,6 +14,7 @@ You may also want to set a different '**Download Destination**' on the main prog
 
 10. Click on the **CHECK or GET GAMES LIST** button.
 
-> This will give an error if no web connection or the '**Cookie.txt**' file is missing a line starting with '**gog-al=**'. _NOTE - Depending on how many games you have in your GOG library, this process could take a little while, though it is likely to be less than 10 minutes, dependent on your web connection._
+> This will give an error if no web connection or the '**Cookie.txt**' file is missing a line starting with '**gog-al=**'.
+> _NOTE - Depending on how many games you have in your GOG library, this process could take a little while, though it is likely to be less than 10 minutes, dependent on your web connection._
 
 > The process does a few things. First it downloads information from each of your GOG library game pages (100 games per page). It is pretty basic limited data. The first page also lists how many pages overall, and that is used to determine how many to download. The GUI collates them all into one big file called '**Games.txt**'. Once complete, the GUI then parses that file to extract Slug, Title, game ID and some other values, which you can see in a resulting '**Games.ini**' file. It also uses the **Title** and game **ID** to create a file called '**Titles.txt**', which it uses to quickly populate the '**Games**' list on the GUI.

@@ -29,7 +29,7 @@ GOGcli GUI and gogcli are an alternate solution to Galaxy, for downloading your 
 
 ![](https://github.com/Twombs/GOGcli-GUI/blob/main/Tutorial/Tutor_02.png?raw=true)
 
-> With the only likely difference being the path in the '_Destination Location_' field.
+> With the only likely difference being the path in the '_Download Destination_' field.
 
 6. Click the **SETUP** button ... one of the few not disabled at this point.
 
@@ -37,6 +37,24 @@ GOGcli GUI and gogcli are an alternate solution to Galaxy, for downloading your 
 
 ![](https://github.com/Twombs/GOGcli-GUI/blob/main/Tutorial/Tutor_03.png?raw=true)
 
-7. Read the instructions near the top of the **SETUP** program window.
+7. Read the information near the top of the **SETUP** program window.
 
 8. Click the **CREATE COOKIE** button. That creates an empty '**Cookie.txt**' file for you to populate.
+
+9. Obtain the required cookie data.
+
+I just needed a line starting with 'gog-al='.
+There are a few ways you can get that. I most recently used a browser addon (extension) to get mine, but Magnitus elaborates on other methods at his '**gogcli.exe**' GitHub page in the **README** section.
+
+### COOKIE DATA
+I use the Brave (Chrome clone) browser, and installed a Chrome addon to get cookie data.
+
+### FURTHER INFORMATION
+
+**gogcli** - https://github.com/Magnitus-/gogcli
+
+**GOGcli GUI** - https://github.com/Twombs/GOGcli-GUI
+
+
+
+

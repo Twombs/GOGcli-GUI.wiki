@@ -47,7 +47,10 @@ GOGcli GUI and gogcli are an alternate solution to Galaxy, for downloading your 
 9. Obtain the required cookie data.
 
 > I just needed a line starting with 'gog-al='.
+
 > There are a few ways you can get that. I most recently used a browser addon (extension) to get mine, but Magnitus elaborates on other methods at his '**gogcli.exe**' GitHub page in the **README** section.
+
+> It is likely that the cookie data will be good for 6 months or more before you need to obtain it again.
 
 ### COOKIE DATA
 I use the Brave (Chrome clone) browser, and installed a Chrome addon to get cookie data.

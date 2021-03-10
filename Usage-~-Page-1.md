@@ -18,11 +18,17 @@ GOGcli GUI and gogcli are an alternate solution to Galaxy, for downloading your 
 5. Run (execute) '**GOGcli GUI.exe**'.
 
 > You should see a splash image.
+
 ![](https://github.com/Twombs/GOGcli-GUI/blob/main/Splash.jpg?raw=true)
+
 > Followed by an error message ... just close it.
+
 ![](https://github.com/Twombs/GOGcli-GUI/blob/main/Tutorial/Tutor_01.png?raw=true)
+
 > And then finish up with the program's main GUI window.
+
 ![](https://github.com/Twombs/GOGcli-GUI/blob/main/Tutorial/Tutor_02.png?raw=true)
+
 With the only likely difference being the path in the '_Destination Location_' field.
 
 6. Click the **SETUP** button ... one of the few not disabled at this point.

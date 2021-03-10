@@ -49,6 +49,10 @@ There are a few ways you can get that. I most recently used a browser addon (ext
 ### COOKIE DATA
 I use the Brave (Chrome clone) browser, and installed a Chrome addon to get cookie data.
 
+> **Get cookies.txt** - https://chrome.google.com/webstore/detail/get-cookiestxt/bgaddhkoddajcdgocldbbfleckgcbcid
+
+> I used that addon to save a cookies.txt file while logged in at GOG on a GOG page, and then extracted the last line (for me) of that saved file, that started with '**gog-al=**'. I then pasted that as the sole content in my earlier created '**Cookie.txt**' file.
+
 ### FURTHER INFORMATION
 
 **gogcli** - https://github.com/Magnitus-/gogcli

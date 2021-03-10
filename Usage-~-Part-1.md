@@ -33,7 +33,7 @@ GOGcli GUI and gogcli are an alternate solution to Galaxy, for downloading your 
 
 6. Click the **SETUP** button ... one of the few not disabled at this point.
 
-> That will result in the following window.
+> That will result in the following window, with default options set.
 
 ![](https://github.com/Twombs/GOGcli-GUI/blob/main/Tutorial/Tutor_03.png?raw=true)
 

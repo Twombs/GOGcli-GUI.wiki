@@ -53,8 +53,12 @@ I use the Brave (Chrome clone) browser, and installed a Chrome addon to get cook
 
 **gogcli** - https://github.com/Magnitus-/gogcli
 
+> GOG Forum - https://www.gog.com/forum/general/gogcli_gog_client/post1
+> and subsequent posts.
+
 **GOGcli GUI** - https://github.com/Twombs/GOGcli-GUI
 
-
+> GOG Forum - https://www.gog.com/forum/general/gogcli_gog_client/post77
+> and subsequent or prior posts.
 
 

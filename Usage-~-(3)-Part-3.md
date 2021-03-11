@@ -12,6 +12,10 @@ The first option to note, is the '**OS Select**' one. That determines how the ot
 
 > NOTE - Clicking the 'ALL' radio button always selects every '_Extras_' file, regardless of the '**OS Select**' value.
 
+To see everything, if some list entries aren't completely shown, you can stretch the width of the '**GAME FILES SELECTOR**' window. Just select an edge and drag to the width wanted.
+
+![](https://github.com/Twombs/GOGcli-GUI/blob/main/Tutorial/Tutor_10.png?raw=true)
+
 (work in progress ... more to come)
 
 ### OTHER USAGE

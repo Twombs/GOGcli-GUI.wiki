@@ -24,7 +24,7 @@ Click the **DOWNLOAD COVER** button, to download a larger cover image from GOG, 
 
 ![](https://github.com/Twombs/GOGcli-GUI/blob/main/Tutorial/Tutor_11.png?raw=true)
 
-The black (DOS like) console windows that appear for different processes, can be hidden if you wish. You can set that option on the **SETUP** window. NOTE - They are not really hidden, just minimized on start, and can be maximized any time from that icon on your Windows taskbar. Those console windows show very little feedback, which should also be displayed in the Status field(s) of the thumbnail cover section of the main window, with maybe a bit more information as well (at times).
+The black (DOS like) console windows that appear for different processes, can be hidden if you wish. You can set that option on the **SETUP** window. NOTE - They are not really hidden, just minimized on start, and can be maximized any time from that icon on your Windows taskbar. Those console windows show very little feedback, but it should also be displayed in the Status field(s) of the thumbnail cover section of the main window, with maybe a bit more information as well (at times).
 
 ![](https://github.com/Twombs/GOGcli-GUI/blob/main/Tutorial/Tutor_12.png?raw=true)
 

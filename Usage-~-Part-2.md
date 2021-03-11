@@ -40,7 +40,7 @@ NOTE - You may need to scroll the list to see this, but a game title that has be
 
 12. Click the **GAME DETAILS** button to see a bit more information about the selected game.
 
-> This is done on demand, downloading the information from GOG, and isn't stored locally.
+> This is done on demand, downloading the information from GOG, and it isn't stored locally.
 
 13. Click the **ADD To MANIFEST** button to get even more information about the selected game.
 

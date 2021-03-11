@@ -42,6 +42,8 @@ NOTE - You may need to scroll the list to see this, but a game title that has be
 
 > This is done on demand, downloading the information from GOG, and it isn't stored locally.
 
+![](https://github.com/Twombs/GOGcli-GUI/blob/main/Tutorial/Tutor_07.png?raw=true)
+
 13. Click the **ADD To MANIFEST** button to get even more information about the selected game.
 
 > This is also downloaded from GOG, but kept locally in a file called '**Manifest.txt**'.
@@ -54,7 +56,7 @@ NOTE - You may need to scroll the list to see this, but a game title that has be
 
 > If you haven't changed the default setting on the **SETUP** window, you will be presented with a '**GAME FILES SELECTOR**' window, which will be populated with all the game and any extra files for the selected game.
 
-![](https://github.com/Twombs/GOGcli-GUI/blob/main/Tutorial/Tutor_07.png?raw=true)
+![](https://github.com/Twombs/GOGcli-GUI/blob/main/Tutorial/Tutor_08.png?raw=true)
 
 > NOTE - If you didn't add the selected game to the manifest, then the program will automatically do so for you, downloading it first and then presenting the '**GAME FILES SELECTOR**' window.
 

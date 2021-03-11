@@ -22,6 +22,10 @@ To see everything, if some list entries aren't completely shown, you can stretch
 
 Click the **DOWNLOAD COVER** button, to download a larger cover image from GOG, this is stored at a location you specify when responding to the prompt. Of course, if you always have it download with a game, you may never need to use this option. It is handy though, for game folders missing a cover image.
 
+![](https://github.com/Twombs/GOGcli-GUI/blob/main/Tutorial/Tutor_11.png?raw=true)
+
 The black (DOS like) console windows that appear for different processes, can be hidden if you wish. You can set that option on the **SETUP** window. NOTE - They are not really hidden, just minimized on start, and can be maximized any time from that icon on your Windows taskbar. Those console windows show very little feedback, which should also be displayed in the Status field(s) of the thumbnail cover section of the main window, with maybe a bit more information as well (at times).
+
+![](https://github.com/Twombs/GOGcli-GUI/blob/main/Tutorial/Tutor_12.png?raw=true)
 
 (work in progress ... more to come)

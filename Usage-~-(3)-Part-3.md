@@ -1,14 +1,22 @@
 ### GAME FILES SELECTOR USAGE
 
-Usage of the 'GAME FILES SELECTOR' window should hopefully be self evident, though a bit of an explanation is probably in order, for some of the useful features that can save on number of clicks.
+Usage of the '**GAME FILES SELECTOR**' window should hopefully be self evident, though a bit of an explanation is probably in order, for some of the useful features that can save on number of clicks.
 
-The first option to note, is the 'OS Select' one. That determines how the other radio options work.
+The first option to note, is the '**OS Select**' one. That determines how the other radio options work.
+
+![](https://github.com/Twombs/GOGcli-GUI/blob/main/Tutorial/Tutor_09.png?raw=true)
+
+> With 'ALL' selected in the '**OS Select**' dropdown combo field, clicking the 'ALL' radio button selects (ticks) every file.
+
+> If 'Win-Lin' was selected instead in '**OS Select**', then only Windows and Linux game files would be selected (ticked) when clicking the 'ALL' radio button. The process ignores what isn't present.
+
+> NOTE - Clicking the 'ALL' radio button always selects every '_Extras_' file, regardless of the '**OS Select**' value.
 
 (work in progress ... more to come)
 
 ### OTHER USAGE
 
-Click the DOWNLOAD COVER button, to download a larger cover image from GOG, this is stored at a location you specify when responding to the prompt. Of course, if you always have it download with a game, you may never need to use this option. It is handy though, for game folders missing a cover image.
+Click the **DOWNLOAD COVER** button, to download a larger cover image from GOG, this is stored at a location you specify when responding to the prompt. Of course, if you always have it download with a game, you may never need to use this option. It is handy though, for game folders missing a cover image.
 
 The black (DOS like) console windows that appear for different processes, can be hidden if you wish. You can set that option on the SETUP window. NOTE - They are not really hidden, just minimized on start, and can be maximized any time from that icon on your Windows taskbar. Those console windows show very little feedback, which should also be displayed in the Status field(s) of the thumbnail cover section of the main window, with maybe a bit more information as well (at times).
 

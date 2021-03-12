@@ -22,6 +22,23 @@ Once you have selected all the files you wish to download, click the **DOWNLOAD*
 
 > If you ever need to stop the downloading process, then enabling the '**Cancel**' checkbox, will stop any further downloading after the current file has finished downloading. If you wish to stop the current download as well, then close the black console window ... if you've set it to be hidden (minimized), you will need to restore it from your Windows taskbar first.
 
+Once downloading has started, you will get feedback at the start of every filename as it is being processed. You will also get a progress bar report of the current downloading file.
+
+> When a file starts downloading, it gets the following text at the start of its file name - **Downloading...**
+
+> Once downloading of a file has finished, its size will be checked, and if okay the following leading text will show instead - **Passed...**
+
+> Or if the size doesn't match that on record, or the file doesn't exist, the leading text will instead be - **Failed...**
+
+Then the file is relocated to the game name sub-folder, and if '**Validate**' was set on the **SETUP** window, that occurs.
+
+> Game files will show the following text at the start of the filename, while being validated and a checksum value exists - **MD5check...**
+
+> Extra game files that are a ZIP file, will show the following leading text instead - **ZIPcheck...**
+
+List rows are colored after the result of each process, accordingly.
+
+
 (work in progress ... more to come)
 
 ### OTHER USAGE

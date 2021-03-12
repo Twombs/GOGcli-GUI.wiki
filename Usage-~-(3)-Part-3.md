@@ -42,8 +42,13 @@ Then the file is relocated to the game name sub-folder, and if '**Validate**' wa
 
 > After an ZIP check the leading text will either be **ZIPokay...** or **ZIPbad...**
 
-List rows are colored after the result of each process, accordingly.
+List rows are colored after the result of each process, accordingly. The colors aren't shown until all selected downloads have completed.
 
+> LIME = successful game file download.
+> AQUA = successful game extra download (or game file without a checksum value).
+> RED = a failed download or failed size check.
+> PALE GREEN = file exists but no size listed to check with.
+> FUCHSIA = a failed (skipped) download due to not enough free drive space at destination.
 
 (work in progress ... more to come)
 

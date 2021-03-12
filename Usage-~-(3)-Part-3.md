@@ -34,6 +34,8 @@ Once downloading has started, you will get feedback at the start of every filena
 
 > Or if the download doesn't occur due to not enough free destination drive space, then it will be - **SKIPPED...**
 
+![](https://github.com/Twombs/GOGcli-GUI/blob/main/Tutorial/Tutor_13.png?raw=true)
+
 Then the file is relocated to the game name sub-folder, and if '**Validate**' was set on the **SETUP** window, that occurs.
 
 > Game files will show the following text at the start of the filename, while being validated and a checksum value exists - **MD5check...**
@@ -43,6 +45,8 @@ Then the file is relocated to the game name sub-folder, and if '**Validate**' wa
 > After an MD5 check the leading text will either be **MD5okay...** or **MD5bad...**
 
 > After an ZIP check the leading text will either be **ZIPokay...** or **ZIPbad...**
+
+![](https://github.com/Twombs/GOGcli-GUI/blob/main/Tutorial/Tutor_14.png?raw=true)
 
 List rows are colored after the result of each process, accordingly. The colors aren't shown until all selected downloads have completed.
 
@@ -56,6 +60,7 @@ List rows are colored after the result of each process, accordingly. The colors 
 
 > FUCHSIA = a failed (skipped) download due to not enough free drive space at destination.
 
+![](https://github.com/Twombs/GOGcli-GUI/blob/main/Tutorial/Tutor_15.png?raw=true)
 
 (work in progress ... more to come)
 

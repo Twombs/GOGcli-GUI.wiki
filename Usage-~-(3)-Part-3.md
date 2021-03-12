@@ -26,11 +26,13 @@ Once downloading has started, you will get feedback at the start of every filena
 
 > When a file starts downloading, it gets the following text at the start of its file name - **Downloading...**
 
-> Once downloading of a file has finished, its size will be checked, and if okay the following leading text will show instead - **Passed...**
+> Once downloading of a file has finished, its size will be checked, and if okay the following leading text will show instead - **PASSED...**
 
-> Or if the size doesn't match that on record, or the file doesn't exist, the leading text will instead be - **Failed...**
+> Or if the size doesn't match that on record, or the file doesn't exist, the leading text will instead be - **FAILED...**
 
-> Or if there is no file size on record, the leading text will be - **Done...**
+> Or if there is no file size on record, the leading text will be - **DONE...**
+
+> Or if the download doesn't occur due to not enough free destination drive space, then it will be - **SKIPPED...**
 
 Then the file is relocated to the game name sub-folder, and if '**Validate**' was set on the **SETUP** window, that occurs.
 

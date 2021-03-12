@@ -50,17 +50,21 @@ Then the file is relocated to the game name sub-folder, and if '**Validate**' wa
 
 List rows are colored after the result of each process, accordingly. The colors aren't shown until all selected downloads have completed.
 
-> LIME = successful game file download.
+> **LIME** = successful game file download.
 
-> AQUA = successful game extra download (or game file without a checksum value).
+> **AQUA** = successful game extra download (or game file without a checksum value).
 
-> RED = a failed download or failed size check.
+> **RED** = a failed download or failed size check.
 
-> PALE GREEN = file exists but no size listed to check with.
+> **PALE GREEN** = file exists but no size listed to check with.
 
-> FUCHSIA = a failed (skipped) download due to not enough free drive space at destination.
+> **FUCHSIA** = a failed (skipped) download due to not enough free drive space at destination.
 
 ![](https://github.com/Twombs/GOGcli-GUI/blob/main/Tutorial/Tutor_15.png?raw=true)
+
+That's the downloading done ... and validation, if you had that selected.
+
+You can click the **LOG** record button on the GUI's main window, to see results and times of each process and what they were.
 
 (work in progress ... more to come)
 
@@ -73,5 +77,7 @@ Click the **DOWNLOAD COVER** button, to download a larger cover image from GOG, 
 The black (DOS like) console windows that appear for different processes, can be hidden if you wish. You can set that option on the **SETUP** window. NOTE - They are not really hidden, just minimized on start, and can be maximized any time from that icon on your Windows taskbar. Those console windows show very little feedback, but it should also be displayed in the Status field(s) of the thumbnail cover section of the main window, with maybe a bit more information as well (at times).
 
 ![](https://github.com/Twombs/GOGcli-GUI/blob/main/Tutorial/Tutor_12.png?raw=true)
+
+The WEB (globe icon) button on the main GUI window, will take you to the web page at GOG of the selected game title.
 
 (work in progress ... more to come)

@@ -16,6 +16,12 @@ To see everything, if some list entries aren't completely shown, you can stretch
 
 ![](https://github.com/Twombs/GOGcli-GUI/blob/main/Tutorial/Tutor_10.png?raw=true)
 
+Once you have selected all the files you wish to download, click the **DOWNLOAD** button.
+
+> This presumes you have previously set the correct '**Download Destination**' folder and sub-folder type naming options, as well as **Language**(s) and **OS**es.
+
+> If you ever need to stop the downloading process, then enabling the '**Cancel**' checkbox, will stop any further downloading after the current file has finished downloading. If you wish to stop the current download as well, then close the black console window ... if you've set it to be hidden (minimized), you will need to restore it from your Windows taskbar first.
+
 (work in progress ... more to come)
 
 ### OTHER USAGE

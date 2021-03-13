@@ -66,7 +66,11 @@ That's the downloading done ... and validation, if you had that selected.
 
 You can click the **LOG** record button on the GUI's main window, to see results and times of each process and what they were.
 
-(work in progress ... more to come)
+If you want to see your downloaded files, then just click the (yellow icon) '**folder**' button on the main GUI window.
+
+![](https://github.com/Twombs/GOGcli-GUI/blob/main/Screenshots/gogcli_main_8.png?raw=true)
+
+If you would like to relocate **Linux** or **Mac** files to a separate sub-folder, then the new **SUB** button on the main GUI window can do that for you. It creates a sub-folder inside the game folder using the '**Slug**' title as the folder name. The process also copies the game cover image (_Folder.jpg_) file to it.
 
 ### OTHER USAGE
 

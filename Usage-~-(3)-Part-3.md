@@ -71,23 +71,3 @@ If you want to see your downloaded files, then just click the (yellow icon) '**f
 ![](https://github.com/Twombs/GOGcli-GUI/blob/main/Screenshots/gogcli_main_8.png?raw=true)
 
 If you would like to relocate **Linux** or **Mac** files to a separate sub-folder, then the new **SUB** button on the main GUI window can do that for you. It creates a sub-folder inside the game folder using the '**Slug**' title as the folder name. The process also copies the game cover image (_Folder.jpg_) file to it.
-
-### OTHER USAGE
-
-Click the **DOWNLOAD COVER** button, to download a larger cover image from GOG, this is stored at a location you specify when responding to the prompt. Of course, if you always have it download with a game, you may never need to use this option. It is handy though, for game folders missing a cover image.
-
-![](https://github.com/Twombs/GOGcli-GUI/blob/main/Tutorial/Tutor_11.png?raw=true)
-
-The black (DOS like) console windows that appear for different processes, can be hidden if you wish. You can set that option on the **SETUP** window. NOTE - They are not really hidden, just minimized on start, and can be maximized any time from that icon on your Windows taskbar. Those console windows show very little feedback, but it should also be displayed in the Status field(s) of the thumbnail cover section of the main window, with maybe a bit more information as well (at times).
-
-![](https://github.com/Twombs/GOGcli-GUI/blob/main/Tutorial/Tutor_12.png?raw=true)
-
-The WEB (globe icon) button on the main GUI window, will take you to the web page at GOG of the selected game title.
-
-**FIND** (magnifying glass icon) button.
-
-**LAST** button.
-
-The '**Program Information**' button on the main GUI window, also provides usage information etc ... and some hidden features, that will be discussed further in **ADVANCED USAGE**.
-
-(work in progress ... more to come)

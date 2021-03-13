@@ -84,4 +84,10 @@ The black (DOS like) console windows that appear for different processes, can be
 
 The WEB (globe icon) button on the main GUI window, will take you to the web page at GOG of the selected game title.
 
+**FIND** (magnifying glass icon) button.
+
+**LAST** button.
+
+The '**Program Information**' button on the main GUI window, also provides usage information etc ... and some hidden features, that will be discussed further in **ADVANCED USAGE**.
+
 (work in progress ... more to come)

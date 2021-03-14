@@ -19,6 +19,18 @@ The **DOWNLOAD** button has two right click menu options to change it into a **V
 
 The '**Games**' list has some right click options, that relate to special usage of the **DOWNLOAD** button and **ADD TO MANIFEST** button.
 
+> Both buttons have a list building option, if you hold down CTRL while clicking them. Both have a current limit of 10 game titles.
+
+> A 'Downloads' list is created with the **DOWNLOAD** button control combination. **THIS FEATURE IS STILL CURRENTLY INCOMPLETE.**
+
+> This will be used to download up to 10 games in one sitting, with minimal clicks.
+
+> The **DOWNLOAD** button gets renamed to **DOWNLOAD LIST** when the first game title is added. 
+
+> A 'Manifests' list is created with the **ADD TO MANIFEST** button control combination.
+
+> The **ADD TO MANIFEST** button gets renamed to **MANIFEST LIST** when the first game title is added. 
+
 (work in progress ... more to come)
 
 

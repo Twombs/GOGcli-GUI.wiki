@@ -19,6 +19,8 @@ The **DOWNLOAD** button has two right click menu options to change it into a **V
 > ![](https://github.com/Twombs/GOGcli-GUI/blob/main/Tutorial/Validate_5.png?raw=true)
 > ![](https://github.com/Twombs/GOGcli-GUI/blob/main/Tutorial/Validate_6.png?raw=true)
 
+> ***
+
 The '**Games**' list has some right click options, that relate to special usage of the **DOWNLOAD** button and **ADD TO MANIFEST** button.
 
 > Both buttons have a list building option, if you hold down CTRL while clicking them. Both have a current limit of 10 game titles.

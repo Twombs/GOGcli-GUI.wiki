@@ -2,6 +2,8 @@
 
 If you want to briefly see a larger version of a thumbnail image, click it. This downloads a large image from GOG, that isn't permanently stored. The image is presented in a splash screen, and moving your mouse enough closes it.
 
+> ***
+
 The **DOWNLOAD** button has two right click menu options to change it into a **VALIDATE** button.
 
 ![](https://github.com/Twombs/GOGcli-GUI/blob/main/Tutorial/Validate.png?raw=true)

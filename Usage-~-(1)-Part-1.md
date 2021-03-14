@@ -75,4 +75,4 @@ I use the Brave (Chrome clone) browser, and installed a Chrome addon to get cook
 
 ***
 
-[HOME](https://github.com/Twombs/GOGcli-GUI/wiki) --- [Part 2](https://github.com/Twombs/GOGcli-GUI/wiki/Usage-~-(2)-Part-2)
+[HOME](https://github.com/Twombs/GOGcli-GUI/wiki) - or - [Part 2](https://github.com/Twombs/GOGcli-GUI/wiki/Usage-~-(2)-Part-2)

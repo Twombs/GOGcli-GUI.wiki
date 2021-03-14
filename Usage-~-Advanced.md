@@ -38,11 +38,13 @@ The '**Games**' list has some right click options, that relate to special usage 
 
 > A 'Manifests' list is created with the **ADD TO MANIFEST** button control combination.
 
-> The **ADD TO MANIFEST** button gets renamed to **MANIFEST LIST** when the first game title is added. 
+> The **ADD TO MANIFEST** button gets renamed to **MANIFEST LIST** when the first game title is added. Go back two screenshots.
 
-> This can be used to add or update the main manifest, for up to 10 games in one sitting.
+> This can be used to add to or update the main manifest, for up to 10 games in one sitting.
 
 > You do get a query when adding to the list, if the game title selected already has a main manifest entry.
+
+The **LOG** (text file icon) button opens the record '_Log.txt_' file in Notepad. It also has a hold down CTRL key combination to view the '_Updated.txt_' file instead.
 
 (work in progress ... more to come)
 

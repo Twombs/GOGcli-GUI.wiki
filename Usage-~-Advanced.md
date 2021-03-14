@@ -40,6 +40,10 @@ The '**Games**' list has some right click options, that relate to special usage 
 
 > The **ADD TO MANIFEST** button gets renamed to **MANIFEST LIST** when the first game title is added. 
 
+> This can be used to add or update the main manifest, for up to 10 games in one sitting.
+
+> You do get a query when adding to the list, if the game title selected already has a main manifest entry.
+
 (work in progress ... more to come)
 
 

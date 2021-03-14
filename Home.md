@@ -32,4 +32,4 @@ Some AV have issues with AutoIt executables, even big names like Microsoft at ti
 
 ***
 
-[Tutorial](https://github.com/Twombs/GOGcli-GUI/wiki/Usage-~-(1)-Part-1)
+[Start the Tutorial](https://github.com/Twombs/GOGcli-GUI/wiki/Usage-~-(1)-Part-1)

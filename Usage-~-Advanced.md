@@ -46,6 +46,10 @@ The '**Games**' list has some right click options, that relate to special usage 
 
 The **LOG** (text file icon) button opens the record '_Log.txt_' file in Notepad. It also has a hold down CTRL key combination to view the '_Updated.txt_' file instead.
 
+> Most processes with the GUI, create a Log record entry, which can be used to double check things, especially if you used the new SHUTDOWN option.
+
+> Every time you click the **CHECK or GET GAMES LIST** button, and game titles from your GOG library are retrieved, the '_Updated.txt_' file gets added to for any game that reports an update. It does that regardless of whether the game is already on the list or not, but it does have an associated date of addition. This can be helpful when the update indicator disappears, especially in your online GOG game library. Viewing the game, as you probably know, clears that indicator.
+
 (work in progress ... more to come)
 
 

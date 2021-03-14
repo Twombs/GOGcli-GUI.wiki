@@ -64,4 +64,4 @@ NOTE - You may need to scroll the list to see this, but a game title that has be
 
 ***
 
-[Part 1](https://github.com/Twombs/GOGcli-GUI/wiki/Usage-~-(1)-Part-1)  -or-  [Part 3](https://github.com/Twombs/GOGcli-GUI/wiki/Usage-~-(3)-Part-3)
+[Part 1](https://github.com/Twombs/GOGcli-GUI/wiki/Usage-~-(1)-Part-1)  - or -  [Part 3](https://github.com/Twombs/GOGcli-GUI/wiki/Usage-~-(3)-Part-3)

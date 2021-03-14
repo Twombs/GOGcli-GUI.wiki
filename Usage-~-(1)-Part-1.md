@@ -73,4 +73,4 @@ I use the Brave (Chrome clone) browser, and installed a Chrome addon to get cook
 > GOG Forum - https://www.gog.com/forum/general/gogcli_gog_client/post77
 > and subsequent or prior posts.
 
-
+[HOME](https://github.com/Twombs/GOGcli-GUI/wiki) --- [Part 2](https://github.com/Twombs/GOGcli-GUI/wiki/Usage-~-(2)-Part-2)

@@ -19,3 +19,9 @@ The **GOGcli GUI** currently has four requirements.
 (3) A 'Cookie.txt' file containing cookie data to allow a connection to GOG.com.
 
 (4) Access to a GOG user library with games in it.
+
+If your AV gives any problem with my EXE file, then please satisfy any doubts, by uploading it to **Virus Total**, after which, if satisfied, you may have to create an exception in your AV for my EXE.
+
+https://www.virustotal.com/gui/
+
+Some AV have issues with AutoIt executables, even big names like Microsoft at times. These are usually false positives in my experience, with them being overzealous. Wait long enough, and the false positives usually go away.

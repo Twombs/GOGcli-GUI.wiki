@@ -61,3 +61,7 @@ NOTE - You may need to scroll the list to see this, but a game title that has be
 > NOTE - If you didn't add the selected game to the manifest, then the program will automatically do so for you, downloading it first and then presenting the '**GAME FILES SELECTOR**' window.
 
 > You can also elect to have it always do that, regardless, just to make sure all the latest files available for the game are presented. See that option on the **SETUP** window. With an existing entry in the manifest, it just replaces (updates) it.
+
+***
+
+[Part 1](https://github.com/Twombs/GOGcli-GUI/wiki/Usage-~-(1)-Part-1)  -  [Part 3](https://github.com/Twombs/GOGcli-GUI/wiki/Usage-~-(3)-Part-3)

@@ -12,6 +12,10 @@ The WEB (globe icon) button on the main GUI window, will take you to the web pag
 
 **FIND** (magnifying glass icon) button.
 
+> If you want to find a game title on the '**Games**' list and have it selected, then enter some unique text into the '_Title_' input field, then click the **FIND** button.
+
+> Once you click the **FIND** button, it remembers the search text until you clear it. It is cleared by holding down the **CTRL** key while clicking the button.
+
 **LAST** button.
 
 The '**Program Information**' button on the main GUI window, also provides usage information etc ... and some hidden features, that will be discussed further in **ADVANCED USAGE**.

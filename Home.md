@@ -20,6 +20,10 @@ The **GOGcli GUI** currently has four requirements.
 
 (4) Access to a GOG user library with games in it.
 
+
+***
+
+
 If your AV gives any problem with my EXE file, then please satisfy any doubts, by uploading it to **Virus Total**, after which, if satisfied, you may have to create an exception in your AV for my EXE.
 
 https://www.virustotal.com/gui/

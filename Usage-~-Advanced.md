@@ -6,6 +6,7 @@ If you want to briefly see a larger version of a thumbnail image, click it. This
 
 The **DOWNLOAD** button has two right click menu options to change it into a **VALIDATE** button.
 
+![](https://github.com/Twombs/GOGcli-GUI/blob/main/Screenshots/gogcli_main_9.png?raw=true)
 ![](https://github.com/Twombs/GOGcli-GUI/blob/main/Tutorial/Validate.png?raw=true)
 
 > **VALIDATE FILE** - This provides you with a file browser to select a file belonging to the currently selected game, which is then validated.
@@ -22,6 +23,8 @@ The **DOWNLOAD** button has two right click menu options to change it into a **V
 > ***
 
 The '**Games**' list has some right click options, that relate to special usage of the **DOWNLOAD** button and **ADD TO MANIFEST** button.
+
+![](https://github.com/Twombs/GOGcli-GUI/blob/main/Screenshots/gogcli_main_7.png?raw=true)
 
 > Both buttons have a list building option, if you hold down CTRL while clicking them. Both have a current limit of 10 game titles.
 

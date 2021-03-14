@@ -17,3 +17,7 @@ The WEB (globe icon) button on the main GUI window, will take you to the web pag
 The '**Program Information**' button on the main GUI window, also provides usage information etc ... and some hidden features, that will be discussed further in **ADVANCED USAGE**.
 
 (work in progress ... more to come)
+
+***
+
+[Other](https://github.com/Twombs/GOGcli-GUI/wiki/Usage-~-(4)-Other) - or - [Advanced](https://github.com/Twombs/GOGcli-GUI/wiki/Usage-~-Advanced)

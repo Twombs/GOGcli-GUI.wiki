@@ -1,6 +1,8 @@
 ### ABOUT
 GOGcli GUI and gogcli are an alternate solution to Galaxy, for downloading your GOG games library 'Offline Installer' files.
 
+**Please Note** - Some of the program windows of the GUI, have been slightly modified since I began this tutorial.
+
 ### GETTING STARTED
 1. Download **gogcli** - https://github.com/Magnitus-/gogcli/releases
 

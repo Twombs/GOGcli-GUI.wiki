@@ -16,6 +16,10 @@ The WEB (globe icon) button on the main GUI window, will take you to the web pag
 
 > Once you click the **FIND** button, it remembers the search text until you clear it. It is cleared by holding down the **CTRL** key while clicking the button.
 
+> The search process starts from the selected entry on the list, and cycles to the start of the list at need, so **FIND** also acts as **NEXT**.
+
+> If you use just a number in the search field, the search will go ahead, but you will be warned of an issue, and the visible result may be wrong. That can be avoided by using an additional space etc. This is due to the fact that numbers exist in a hidden ID column, and the search does all columns.
+
 **LAST** button.
 
 The '**Program Information**' button on the main GUI window, also provides usage information etc ... and some hidden features, that will be discussed further in **ADVANCED USAGE**.

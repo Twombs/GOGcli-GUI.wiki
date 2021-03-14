@@ -32,7 +32,9 @@ The '**Games**' list has some right click options, that relate to special usage 
 
 > This will be used to download up to 10 games in one sitting, with minimal clicks.
 
-> The **DOWNLOAD** button gets renamed to **DOWNLOAD LIST** when the first game title is added. 
+> The **DOWNLOAD** button gets renamed to **DOWNLOAD LIST** when the first game title is added.
+
+> ![](https://github.com/Twombs/GOGcli-GUI/blob/main/Screenshots/gogcli_main_6.png?raw=true)
 
 > A 'Manifests' list is created with the **ADD TO MANIFEST** button control combination.
 

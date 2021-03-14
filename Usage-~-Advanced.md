@@ -2,7 +2,15 @@
 
 If you want to briefly see a larger version of a thumbnail image, click it. This downloads a large image from GOG, that isn't permanently stored. The image is presented in a splash screen, and moving your mouse enough closes it.
 
-The **DOWNLOAD** button has two right click options to change it into a **VALIDATE** button.
+The **DOWNLOAD** button has two right click menu options to change it into a **VALIDATE** button.
+
+![](https://github.com/Twombs/GOGcli-GUI/blob/main/Tutorial/Validate.png?raw=true)
+
+> **VALIDATE FILE** - This provides you with a file browser to select a file belonging to the currently selected game, which is then validated.
+
+> ![](https://github.com/Twombs/GOGcli-GUI/blob/main/Tutorial/Validate_2.png?raw=true)
+
+> **VALIDATE GAME** - This provides you with a folder browser to select a folder belonging to the currently selected game, which then has its files validated.
 
 The '**Games**' list has some right click options, that relate to special usage of the **DOWNLOAD** button and **ADD TO MANIFEST** button.
 

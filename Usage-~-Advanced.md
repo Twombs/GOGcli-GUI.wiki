@@ -10,7 +10,12 @@ The **DOWNLOAD** button has two right click menu options to change it into a **V
 
 > ![](https://github.com/Twombs/GOGcli-GUI/blob/main/Tutorial/Validate_2.png?raw=true)
 
-> **VALIDATE GAME** - This provides you with a folder browser to select a folder belonging to the currently selected game, which then has its files validated.
+> **VALIDATE GAME** - This provides you with a folder browser to select a folder belonging to the currently selected game, which then has its files validated. You have the added option of having sub-folder files also be processed.
+
+> ![](https://github.com/Twombs/GOGcli-GUI/blob/main/Tutorial/Validate_3.png?raw=true)
+> ![](https://github.com/Twombs/GOGcli-GUI/blob/main/Tutorial/Validate_4.png?raw=true)
+> ![](https://github.com/Twombs/GOGcli-GUI/blob/main/Tutorial/Validate_5.png?raw=true)
+> ![](https://github.com/Twombs/GOGcli-GUI/blob/main/Tutorial/Validate_6.png?raw=true)
 
 The '**Games**' list has some right click options, that relate to special usage of the **DOWNLOAD** button and **ADD TO MANIFEST** button.
 

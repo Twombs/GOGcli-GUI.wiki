@@ -22,7 +22,7 @@ The **DOWNLOAD** button has two right click menu options to change it into a **V
 
 > ***
 
-The '**Games**' list has some right click options, that relate to special usage of the **DOWNLOAD** button and **ADD TO MANIFEST** button.
+The '**Games**' list has some right click options, that relate to special usage of the **DOWNLOAD** button and **ADD TO MANIFEST** button. This relates to lists that can be viewed or cleared. Viewing also allows manual editing in Notepad.
 
 ![](https://github.com/Twombs/GOGcli-GUI/blob/main/Screenshots/gogcli_main_7.png?raw=true)
 

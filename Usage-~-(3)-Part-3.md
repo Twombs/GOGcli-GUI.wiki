@@ -71,3 +71,7 @@ If you want to see your downloaded files, then just click the (yellow icon) '**f
 ![](https://github.com/Twombs/GOGcli-GUI/blob/main/Screenshots/gogcli_main_8.png?raw=true)
 
 If you would like to relocate **Linux** or **Mac** files to a separate sub-folder, then the new **SUB** button on the main GUI window can do that for you. It creates a sub-folder inside the game folder using the '**Slug**' title as the folder name. The process also copies the game cover image (_Folder.jpg_) file to it.
+
+***
+
+[Part 2](https://github.com/Twombs/GOGcli-GUI/wiki/Usage-~-(2)-Part-2)  - or -  [Part 4](https://github.com/Twombs/GOGcli-GUI/wiki/Usage-~-(4)-Part-4)

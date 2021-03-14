@@ -34,4 +34,4 @@ The '**Program Information**' button on the main GUI window, also provides usage
 
 ***
 
-[Other](https://github.com/Twombs/GOGcli-GUI/wiki/Usage-~-(4)-Other) - or - [Advanced](https://github.com/Twombs/GOGcli-GUI/wiki/Usage-~-Advanced)
+[Part 3](https://github.com/Twombs/GOGcli-GUI/wiki/Usage-~-(3)-Part-3) - or - [Advanced](https://github.com/Twombs/GOGcli-GUI/wiki/Usage-~-Advanced)

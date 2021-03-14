@@ -74,4 +74,4 @@ If you would like to relocate **Linux** or **Mac** files to a separate sub-folde
 
 ***
 
-[Part 2](https://github.com/Twombs/GOGcli-GUI/wiki/Usage-~-(2)-Part-2)  - or -  [Part 4](https://github.com/Twombs/GOGcli-GUI/wiki/Usage-~-(4)-Other)
+[Part 2](https://github.com/Twombs/GOGcli-GUI/wiki/Usage-~-(2)-Part-2)  - or -  [Other](https://github.com/Twombs/GOGcli-GUI/wiki/Usage-~-(4)-Other)

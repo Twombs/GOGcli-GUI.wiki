@@ -46,6 +46,12 @@ The '**Games**' list has some right click options, that relate to special usage 
 
 > ***
 
+The **ADD TO MANIFEST** button has another hold down combination option, this time with the **SHIFT** key.
+
+> That option presents a query prompt, allowing you to view the temporary manifest file (_manifest.json_), which gets overwritten every time you retrieve a manifest entry from GOG. The other option is to see the main manifest file (_Manifest.txt_), which contains all the game entries you have retrieved.
+
+> ***
+
 The **LOG** (text file icon) button opens the record '_Log.txt_' file in Notepad. It also has a hold down CTRL key combination to view the '_Updated.txt_' file instead.
 
 > Most processes with the GUI, create a Log record entry, which can be used to double check things, especially if you used the new SHUTDOWN option.

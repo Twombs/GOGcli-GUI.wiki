@@ -44,6 +44,8 @@ The '**Games**' list has some right click options, that relate to special usage 
 
 > You do get a query when adding to the list, if the game title selected already has a main manifest entry.
 
+> ***
+
 The **LOG** (text file icon) button opens the record '_Log.txt_' file in Notepad. It also has a hold down CTRL key combination to view the '_Updated.txt_' file instead.
 
 > Most processes with the GUI, create a Log record entry, which can be used to double check things, especially if you used the new SHUTDOWN option.

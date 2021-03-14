@@ -22,6 +22,12 @@ The WEB (globe icon) button on the main GUI window, will take you to the web pag
 
 **LAST** button.
 
+> On first use of the program, the **LAST** button won't do anything. For it to be usable, you need to do two things. (1) Acquire a new game from GOG. (2) Click the **CHECK or GET GAMES LIST** button to get an updated list of games.
+
+> Once you have more than one new game, the **LAST** button cycles through a list of newly added games.
+
+> To reset the cycle, hold down **CTRL** while clicking the button.
+
 The '**Program Information**' button on the main GUI window, also provides usage information etc ... and some hidden features, that will be discussed further in **ADVANCED USAGE**.
 
 (work in progress ... more to come)

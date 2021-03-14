@@ -29,3 +29,7 @@ If your AV gives any problem with my EXE file, then please satisfy any doubts, b
 https://www.virustotal.com/gui/
 
 Some AV have issues with AutoIt executables, even big names like Microsoft at times. These are usually false positives in my experience, with them being overzealous. Wait long enough, and the false positives usually go away.
+
+***
+
+[Tutorial](https://github.com/Twombs/GOGcli-GUI/wiki/Usage-~-(1)-Part-1)

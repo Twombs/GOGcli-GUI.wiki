@@ -44,11 +44,11 @@ The '**Games**' list has some right click options, that relate to special usage 
 
 > ![](https://github.com/Twombs/GOGcli-GUI/blob/main/Screenshots/gogcli_selector_11.png?raw=true)
 
-> Note the new **SHUTDOWN** option and '**Skip**' option, plus other additions and changes to the above window. You can also see that the window caption says '**Download List**' at the end rather than a game title.
-
-> A 'Manifests' list is created with the **ADD TO MANIFEST** button control combination.
+> Note the new **SHUTDOWN** option and '**Skip**' option, plus other additions and changes to the above window. You can also see that the window caption says '**Downloads List**' at the end rather than a game title.
 
 > ***
+
+> A 'Manifests' list is created with the **ADD TO MANIFEST** button control combination.
 
 > The **ADD TO MANIFEST** button gets renamed to **MANIFEST LIST** when the first game title is added. Go back two screenshots.
 

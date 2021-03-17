@@ -60,6 +60,8 @@ List rows are colored after the result of each process, accordingly. The colors 
 
 > **FUCHSIA** = a failed (skipped) download due to not enough free drive space at destination.
 
+> **GREY** = file skipped due to already existing in destination game folder (there is a new 'Skip' option added to the window).
+
 ![](https://github.com/Twombs/GOGcli-GUI/blob/main/Tutorial/Tutor_15.png?raw=true)
 
 That's the downloading done ... and validation, if you had that selected.

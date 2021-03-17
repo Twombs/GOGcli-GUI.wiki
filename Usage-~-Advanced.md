@@ -40,13 +40,15 @@ The '**Games**' list has some right click options, that relate to special usage 
 
 > First it checks that all the games listed have an entry in the manifest, and if not downloads the data to make it so.
 
-> Then it builds a list of files and required information for each one. Then it loads them into the 'Game Files Selector' window.
+> Then it builds a list of files and required information for each one. Then it loads them into the '**Game Files Selector**' window.
 
 > ![](https://github.com/Twombs/GOGcli-GUI/blob/main/Screenshots/gogcli_selector_11.png?raw=true)
 
-> Note the new SHUTDOWN option and 'Skip' option, plus other additions and changes to the above window.
+> Note the new **SHUTDOWN** option and '**Skip**' option, plus other additions and changes to the above window. You can also see that the window caption says '**Download List**' at the end rather than a game title.
 
 > A 'Manifests' list is created with the **ADD TO MANIFEST** button control combination.
+
+> ***
 
 > The **ADD TO MANIFEST** button gets renamed to **MANIFEST LIST** when the first game title is added. Go back two screenshots.
 

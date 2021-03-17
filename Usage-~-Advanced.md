@@ -50,7 +50,7 @@ The '**Games**' list has some right click options, that relate to special usage 
 
 > A 'Manifests' list is created with the **ADD TO MANIFEST** button control combination.
 
-> The **ADD TO MANIFEST** button gets renamed to **MANIFEST LIST** when the first game title is added. Go back two screenshots.
+> The **ADD TO MANIFEST** button gets renamed to **MANIFEST LIST** when the first game title is added. Go back three screenshots to see a renamed MANIFEST button.
 
 > This can be used to add to or update the main manifest, for up to 10 games in one sitting.
 

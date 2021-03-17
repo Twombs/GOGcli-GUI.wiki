@@ -28,13 +28,23 @@ The '**Games**' list has some right click options, that relate to special usage 
 
 > Both buttons have a list building option, if you hold down CTRL while clicking them. Both have a current limit of 10 game titles.
 
-> A 'Downloads' list is created with the **DOWNLOAD** button control combination. **THIS FEATURE IS STILL CURRENTLY INCOMPLETE.**
+> A 'Downloads' list is created with the **DOWNLOAD** button control combination.
 
 > This will be used to download up to 10 games in one sitting, with minimal clicks.
 
 > The **DOWNLOAD** button gets renamed to **DOWNLOAD LIST** when the first game title is added.
 
 > ![](https://github.com/Twombs/GOGcli-GUI/blob/main/Screenshots/gogcli_main_6.png?raw=true)
+
+> Clicking the **DOWNLOAD LIST** button processes the game titles on the '**Downloads**' list.
+
+> First it checks that all the games listed have an entry in the manifest, and if not downloads the data to make it so.
+
+> Then it builds a list of files and required information for each one. Then it loads them into the 'Game Files Selector' window.
+
+> ![](https://github.com/Twombs/GOGcli-GUI/blob/main/Screenshots/gogcli_selector_11.png?raw=true)
+
+> Note the new SHUTDOWN option and 'Skip' option, plus other additions and changes to the above window.
 
 > A 'Manifests' list is created with the **ADD TO MANIFEST** button control combination.
 
